@@ -1,0 +1,89 @@
+{
+  "role_title": "Software Engineering",
+  "location": "Austin, TX",
+  "summary": "The Austin, TX market for mid-level Software Engineering features solid hiring velocity led by companies like Elastic and Oracle. However, salary transparency is low at 10.4%, requiring competitive benchmarking against the observed median of $230,000.",
+  "insights": [
+    {
+      "category": "Demand",
+      "finding": "A total of 48 relevant mid-level Software Engineering postings were identified in Austin, TX, with strong recent activity (30 postings within 0-7 days).",
+      "confidence": "Medium",
+      "evidence_count": 48,
+      "justification": "Confidence is Medium based on 48 relevant postings (falling within the 10-29 / 30+ range with consistent patterns).",
+      "caveat": null
+    },
+    {
+      "category": "Market Dynamics",
+      "finding": "Elastic leads hiring demand in Austin with 12 postings (25% share), followed by Oracle Corporation (4 postings) and Procore (3 postings).",
+      "confidence": "Medium",
+      "evidence_count": 48,
+      "justification": "Grounded in 48 analyzed postings showing clear employer concentration.",
+      "caveat": null
+    },
+    {
+      "category": "Compensation",
+      "finding": "Disclosed salaries show a median of $230,000, with a P25 of $188,000 and min of $135,000.",
+      "confidence": "Low",
+      "evidence_count": 5,
+      "justification": "Confidence is Low because only 5 disclosed salaries were available (<15 pay data points threshold).",
+      "caveat": "Only 10.4% (5 of 48) of postings disclosed explicit pay figures."
+    },
+    {
+      "category": "Skills",
+      "finding": "Core technical skills in highest demand include Software Engineering (16.7%), Java (8.3%), Python (8.3%), Cloud-Native (6.2%), and Linux (6.2%).",
+      "confidence": "Medium",
+      "evidence_count": 48,
+      "justification": "Based on analysis across 48 unique postings.",
+      "caveat": null
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Software Engineer",
+    "recommended_salary_band": "Insufficient salary disclosure (only 5 out of 48 postings disclosed pay; observed median is $230,000).",
+    "top_skills_to_lead_with": [
+      "Software Engineering",
+      "Java",
+      "Python",
+      "Cloud-Native",
+      "Linux"
+    ],
+    "reasoning": "Based on 48 analyzed postings showing active hiring by key employers like Elastic and Oracle, with high demand for foundational engineering skills like Java and Python."
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "Driven by steady hiring volume with top employers like Elastic actively posting, though low salary transparency (10.4%) requires careful competitive benchmarking."
+  },
+  "run_notes": {
+    "questions_asked": [
+      "What specific discipline of engineer are you looking for (e.g., Software, Mechanical, Civil)?",
+      "Which city or metro area in Texas should we target?",
+      "What seniority level is required (e.g., Entry-level, Senior, Director)?"
+    ],
+    "answers_given": {
+      "What specific discipline of engineer are you looking for (e.g., Software, Mechanical, Civil)?": "Software Engineering",
+      "Which city or metro area in Texas should we target?": "Austin, TX",
+      "What seniority level is required (e.g., Entry-level, Senior, Director)?": "Mid-level"
+    },
+    "search_queries_used": [
+      "what='Software Engineer' where='Austin, TX' country=us page=1 max_days_old=30"
+    ],
+    "postings_fetched": 48,
+    "postings_analysed": 48,
+    "retries_used": 0,
+    "assumptions": [
+      "Target currency defaulted to 'USD' based on request location/config.",
+      "Request clarity check: is_clear=False (The role 'Engineer' is too broad across multiple disciplines, and 'Texas' is a large state with diverse hiring markets without a city or remote specification.).",
+      "Resolved hiring request after clarification: 'Software Engineering' in 'Austin, TX'.",
+      "Search plan created: titles=['Software Engineer', 'Software Developer', 'Back End Developer', 'Full Stack Developer'], where='Austin, TX', country='us'.",
+      "Deduplication pass: 50 raw fetched -> 48 total unique postings accumulated."
+    ],
+    "api_warnings": [],
+    "salary_data_limitations": [
+      "Only 10.4% (5/48) of postings disclosed explicit pay; salary bands reflect a partial sample.",
+      "Excluded 43 Adzuna-predicted salary estimate(s) from disclosed pay statistics.",
+      "Excluded 43 salary record(s) due to 'predicted_only'."
+    ],
+    "other_notes": [
+      "Analysed 48 unique postings out of 48 fetched."
+    ]
+  }
+}

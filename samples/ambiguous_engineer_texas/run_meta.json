@@ -1,0 +1,166 @@
+{
+  "thread_id": "26730180-c6eb-4615-8c3f-626b9f169faa",
+  "request": {
+    "role": "Engineer",
+    "location": "Texas",
+    "seniority": null,
+    "work_mode": null,
+    "currency": null,
+    "enable_plan_approval": false,
+    "user_id": "default"
+  },
+  "retry_count": 0,
+  "postings_count": 48,
+  "metrics": {
+    "total_fetched_unique": 48,
+    "relevant_postings_count": 48,
+    "recency_counts": {
+      "0_7d": 30,
+      "8_14d": 10,
+      "15_30d": 8,
+      "31d_plus": 0,
+      "unknown": 0
+    },
+    "top_employers": [
+      {
+        "company": "Elastic",
+        "count": 12,
+        "share_pct": 25.0
+      },
+      {
+        "company": "Oracle Corporation",
+        "count": 4,
+        "share_pct": 8.3
+      },
+      {
+        "company": "Procore",
+        "count": 3,
+        "share_pct": 6.2
+      },
+      {
+        "company": "IBM",
+        "count": 2,
+        "share_pct": 4.2
+      },
+      {
+        "company": "Jobot",
+        "count": 2,
+        "share_pct": 4.2
+      },
+      {
+        "company": "Housecall Pro",
+        "count": 2,
+        "share_pct": 4.2
+      },
+      {
+        "company": "dbt Labs",
+        "count": 2,
+        "share_pct": 4.2
+      },
+      {
+        "company": "Charles Schwab",
+        "count": 2,
+        "share_pct": 4.2
+      }
+    ],
+    "target_currency": "USD",
+    "salary_period": "annual",
+    "disclosed_salary_count": 5,
+    "predicted_salary_count": 43,
+    "salary_disclosure_pct": 10.4,
+    "min_salary": 135000.0,
+    "max_salary": 52000000.0,
+    "p25_salary": 188000.0,
+    "median_salary": 230000.0,
+    "p75_salary": 7800000.0,
+    "excluded_salary_reasons": {
+      "predicted_only": 43
+    },
+    "fx_rate_notes": [],
+    "top_skills": [
+      {
+        "skill": "Software Engineering",
+        "count": 8,
+        "share_pct": 16.7
+      },
+      {
+        "skill": "Java",
+        "count": 4,
+        "share_pct": 8.3
+      },
+      {
+        "skill": "Python",
+        "count": 4,
+        "share_pct": 8.3
+      },
+      {
+        "skill": "Cloud-Native",
+        "count": 3,
+        "share_pct": 6.2
+      },
+      {
+        "skill": "Linux",
+        "count": 3,
+        "share_pct": 6.2
+      },
+      {
+        "skill": "C/C++",
+        "count": 3,
+        "share_pct": 6.2
+      },
+      {
+        "skill": "APIs",
+        "count": 3,
+        "share_pct": 6.2
+      },
+      {
+        "skill": "TypeScript",
+        "count": 2,
+        "share_pct": 4.2
+      },
+      {
+        "skill": "C++",
+        "count": 2,
+        "share_pct": 4.2
+      },
+      {
+        "skill": "5G NR",
+        "count": 2,
+        "share_pct": 4.2
+      },
+      {
+        "skill": "4G LTE",
+        "count": 2,
+        "share_pct": 4.2
+      },
+      {
+        "skill": "Distributed Systems",
+        "count": 2,
+        "share_pct": 4.2
+      },
+      {
+        "skill": "Elasticsearch",
+        "count": 2,
+        "share_pct": 4.2
+      },
+      {
+        "skill": "Lucene",
+        "count": 2,
+        "share_pct": 4.2
+      },
+      {
+        "skill": "Vector Search",
+        "count": 2,
+        "share_pct": 4.2
+      }
+    ]
+  },
+  "run_notes": [
+    "Target currency defaulted to 'USD' based on request location/config.",
+    "Request clarity check: is_clear=False (The role 'Engineer' is too broad across multiple disciplines, and 'Texas' is a large state with diverse hiring markets without a city or remote specification.).",
+    "Resolved hiring request after clarification: 'Software Engineering' in 'Austin, TX'.",
+    "Search plan created: titles=['Software Engineer', 'Software Developer', 'Back End Developer', 'Full Stack Developer'], where='Austin, TX', country='us'.",
+    "Deduplication pass: 50 raw fetched -> 48 total unique postings accumulated."
+  ],
+  "error_log": []
+}

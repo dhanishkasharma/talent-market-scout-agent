@@ -1,0 +1,165 @@
+{
+  "thread_id": "8c0fa076-829d-4644-8ff4-444ec040de76",
+  "request": {
+    "role": "Data Analyst",
+    "location": "Bangalore",
+    "seniority": null,
+    "work_mode": null,
+    "currency": null,
+    "enable_plan_approval": false,
+    "user_id": "default"
+  },
+  "retry_count": 0,
+  "postings_count": 50,
+  "metrics": {
+    "total_fetched_unique": 50,
+    "relevant_postings_count": 50,
+    "recency_counts": {
+      "0_7d": 20,
+      "8_14d": 16,
+      "15_30d": 14,
+      "31d_plus": 0,
+      "unknown": 0
+    },
+    "top_employers": [
+      {
+        "company": "Eurofins GSC IT DC",
+        "count": 3,
+        "share_pct": 6.0
+      },
+      {
+        "company": "Smiths Detection",
+        "count": 2,
+        "share_pct": 4.0
+      },
+      {
+        "company": "Target",
+        "count": 2,
+        "share_pct": 4.0
+      },
+      {
+        "company": "Cisco",
+        "count": 2,
+        "share_pct": 4.0
+      },
+      {
+        "company": "Euromonitor",
+        "count": 2,
+        "share_pct": 4.0
+      },
+      {
+        "company": "India\u2019s first online school",
+        "count": 1,
+        "share_pct": 2.0
+      },
+      {
+        "company": "ascendion",
+        "count": 1,
+        "share_pct": 2.0
+      },
+      {
+        "company": "Gururo",
+        "count": 1,
+        "share_pct": 2.0
+      }
+    ],
+    "target_currency": "INR",
+    "salary_period": "annual",
+    "disclosed_salary_count": 5,
+    "predicted_salary_count": 0,
+    "salary_disclosure_pct": 10.0,
+    "min_salary": 600000.0,
+    "max_salary": 19200000.0,
+    "p25_salary": 1100000.0,
+    "median_salary": 1450000.0,
+    "p75_salary": 1950000.0,
+    "excluded_salary_reasons": {
+      "missing": 45
+    },
+    "fx_rate_notes": [],
+    "top_skills": [
+      {
+        "skill": "Analytics",
+        "count": 6,
+        "share_pct": 12.0
+      },
+      {
+        "skill": "SQL",
+        "count": 5,
+        "share_pct": 10.0
+      },
+      {
+        "skill": "Data Science",
+        "count": 4,
+        "share_pct": 8.0
+      },
+      {
+        "skill": "Data Governance",
+        "count": 3,
+        "share_pct": 6.0
+      },
+      {
+        "skill": "Power BI",
+        "count": 2,
+        "share_pct": 4.0
+      },
+      {
+        "skill": "Python",
+        "count": 2,
+        "share_pct": 4.0
+      },
+      {
+        "skill": "Data Quality",
+        "count": 2,
+        "share_pct": 4.0
+      },
+      {
+        "skill": "Data Visualization",
+        "count": 2,
+        "share_pct": 4.0
+      },
+      {
+        "skill": "Reporting",
+        "count": 2,
+        "share_pct": 4.0
+      },
+      {
+        "skill": "Artificial Intelligence",
+        "count": 2,
+        "share_pct": 4.0
+      },
+      {
+        "skill": "DAX",
+        "count": 1,
+        "share_pct": 2.0
+      },
+      {
+        "skill": "Power Query",
+        "count": 1,
+        "share_pct": 2.0
+      },
+      {
+        "skill": "SAS",
+        "count": 1,
+        "share_pct": 2.0
+      },
+      {
+        "skill": "PL/SQL",
+        "count": 1,
+        "share_pct": 2.0
+      },
+      {
+        "skill": "Apache Spark",
+        "count": 1,
+        "share_pct": 2.0
+      }
+    ]
+  },
+  "run_notes": [
+    "Target currency defaulted to 'INR' based on request location/config.",
+    "Request clarity check: is_clear=True (The role ('Data Analyst') and location ('Bangalore') are specific and actionable enough to begin a talent market search.).",
+    "Search plan created: titles=['Data Analyst', 'Business Analyst', 'BI Analyst'], where='Bangalore', country='in'.",
+    "Deduplication pass: 50 raw fetched -> 50 total unique postings accumulated."
+  ],
+  "error_log": []
+}

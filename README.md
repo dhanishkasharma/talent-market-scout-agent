@@ -2,6 +2,12 @@
 
 A human-in-the-loop AI agent built with **LangGraph**, **LangChain**, **FastAPI**, and **React** that turns a hiring request (e.g., `"Data Analyst, Bangalore"` or `"Engineer, Texas"`) into an evidence-backed talent market brief containing demand volume, compensation bands, top requested skills, hiring outlook, and full audit notes.
 
+- **Live Web App:** https://talent-market-scout-ui.onrender.com
+- **Live Backend API & Swagger Docs:** https://talent-market-scout-agent-c1hj.onrender.com/docs *(Health: `/api/health`)*
+- **Technical Write-Up:** [docs/writeup.md](docs/writeup.md)
+
+> *Note: Hosted on Render's free tier — the first request after 15 minutes of inactivity may take ~30–50s to wake the backend.*
+
 ---
 
 ## Features
@@ -133,11 +139,9 @@ npm run build
 ---
 
 ## Sample Runs
-See `samples/`:
-- `samples/clear_data_analyst_bangalore/` — Clear request skipping clarification.
-- `samples/ambiguous_engineer_texas/` — Ambiguous request triggering Step 2 `interrupt()` and resuming on the same `thread_id`.
-
-> Note: Sample artifacts committed prior to live API key configuration are generated via `backend/scripts/generate_offline_samples.py` using synthetic fixtures and are explicitly labelled as offline demonstrations. Run `run_cli.py` with live `.env` credentials to replace them with live Adzuna market briefs.
+See `samples/` for two live Adzuna + Gemini runs (each with `brief.json`, `brief.md`, and `run_meta.json`):
+- `samples/clear_data_analyst_bangalore/` — Clear request (`"Data Analyst, Bangalore"`) skipping clarification (`50` unique/relevant postings).
+- `samples/ambiguous_engineer_texas/` — Ambiguous request (`"Engineer, Texas"`) triggering Step 2 `interrupt()` with 3 clarifying questions and resuming on the same `thread_id` (`48` unique/relevant postings).
 
 ---
 
@@ -157,6 +161,8 @@ See `samples/`:
 ---
 
 ## Deployment
-Deployment manifests are provided under `deployment/`:
-- `deployment/render.yaml` for Render backend + static frontend deployment.
-- `deployment/Dockerfile` for containerized FastAPI deployment.
+- **Live Frontend:** https://talent-market-scout-ui.onrender.com
+- **Live Backend:** https://talent-market-scout-agent-c1hj.onrender.com
+- Deployment manifests are provided under `deployment/`:
+  - `deployment/render.yaml` for Render backend + static frontend deployment.
+  - `deployment/Dockerfile` for containerized FastAPI deployment.

@@ -55,6 +55,17 @@ class RunResponse(BaseModel):
     brief_markdown: Optional[str] = None
 
 
+@app.get("/")
+def root() -> dict[str, str]:
+    """Root endpoint pointing callers to interactive API docs and health check."""
+    return {
+        "service": "Talent Market Scout Agent API",
+        "status": "ok",
+        "docs": "/docs",
+        "health": "/api/health",
+    }
+
+
 @app.get("/api/health")
 def health_check() -> dict[str, Any]:
     """Return backend service health and non-sensitive configuration readiness."""
